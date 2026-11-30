@@ -17,3 +17,10 @@ Aprender a utilizar ferramentas de controle de versão.
 ## Mensagem
 
 Olá!
+
+## Conhecimentos adquiridos
+
+- Criação de repositórios locais.
+- Registro de alterações com commits.
+- Publicação de projetos no GitHub.
+- Utilização do GitHub Desktop.
