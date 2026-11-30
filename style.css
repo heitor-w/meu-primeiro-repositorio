@@ -8,3 +8,16 @@ body {
 h1 {
     color: #2563eb;
 }
+ul {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #0f766e;
+}
